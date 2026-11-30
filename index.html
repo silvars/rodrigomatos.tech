@@ -314,6 +314,25 @@
     .creds div { padding-left: 16px; position: relative; }
     .creds div::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; background: var(--orange); border-radius: 50%; }
 
+    /* CERTIFICAÇÕES */
+    .cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 48px; }
+    .cert-card { display: block; border: 1px solid var(--rule); border-radius: 14px; padding: 28px 26px; text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; }
+    .cert-card:hover { border-color: var(--orange); transform: translateY(-2px); }
+    .cert-icon { width: 48px; height: 48px; object-fit: contain; }
+    .cert-issuer { margin-top: 18px; font-size: .85rem; font-weight: 650; color: var(--brand-text); }
+    .cert-name { font-stretch: 106%; font-weight: 600; font-size: 1.2rem; line-height: 1.3; color: var(--ink); margin-top: 6px; }
+    .cert-date { margin-top: 10px; font-size: .85rem; color: var(--muted); }
+    .cert-profile { display: inline-flex; align-items: center; gap: 6px; margin-top: 36px; font-weight: 650; color: var(--brand-text); text-decoration: none; }
+    .cert-profile:hover { color: var(--orange-ink); }
+    .cert-subhead { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--rule); font-size: .85rem; font-weight: 650; letter-spacing: .02em; text-transform: uppercase; color: var(--muted); }
+    .cert-grid--secondary { margin-top: 20px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .cert-card--secondary { padding: 18px 20px; }
+    .cert-card--secondary .cert-issuer { margin-top: 0; }
+    .cert-card--secondary .cert-name { font-size: 1rem; margin-top: 4px; }
+    .cert-card--secondary .cert-date { margin-top: 6px; }
+    .cert-link { display: inline-flex; align-items: center; gap: 4px; margin-top: 14px; font-size: .85rem; font-weight: 650; color: var(--brand-text); }
+    .cert-card--secondary:hover .cert-link { color: var(--orange-ink); }
+
     /* CONTATO */
     .contact { background: var(--brand); color: var(--on-brand-soft); }
     .contact-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 48px; align-items: end; }
@@ -399,6 +418,7 @@
       <a href="#ai" data-i18n="nav_ai">IA</a>
       <a href="#product" data-i18n="nav_project">Projetos</a>
       <a href="#skills" data-i18n="nav_skills">Skills</a>
+      <a href="#certifications" data-i18n="nav_cert">Certificações</a>
       <a href="#contact" data-i18n="nav_contact">Contato</a>
     </nav>
     <div class="lang" role="group" aria-label="Idioma / Language">
@@ -418,6 +438,7 @@
   <a href="#ai" onclick="toggleMenu()" data-i18n="nav_ai">IA</a>
   <a href="#product" onclick="toggleMenu()" data-i18n="nav_project">Projetos</a>
   <a href="#skills" onclick="toggleMenu()" data-i18n="nav_skills">Skills</a>
+  <a href="#certifications" onclick="toggleMenu()" data-i18n="nav_cert">Certificações</a>
   <a href="#contact" onclick="toggleMenu()" data-i18n="nav_contact">Contato</a>
 </div>
 
@@ -788,7 +809,46 @@
       <div data-i18n="lang1">Português: nativo</div>
       <div data-i18n="lang2">Inglês: avançado</div>
       <div>Sun Certified Programmer, Java SE 5.0</div>
-      <div>Scrum Fundamentals Certified</div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICAÇÕES -->
+<section id="certifications">
+  <div class="wrap">
+    <p class="kicker" data-i18n="cert_eyebrow">Certificações</p>
+    <h2 class="display" data-i18n="cert_title">Google Cloud e IA generativa</h2>
+    <p class="lede" data-i18n="cert_sub">Credenciais em formação contínua no Google Cloud Skills Boost, com foco em Google Cloud e IA generativa.</p>
+    <div class="cert-grid">
+      <a class="cert-card" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/29957420" target="_blank" rel="noopener">
+        <img class="cert-icon" src="assets/certs/gcp-gen-ai-beyond-chatbot.png" alt="Badge: Gen AI: Beyond the Chatbot" width="48" height="48" loading="lazy">
+        <p class="cert-issuer">Google Cloud</p>
+        <h3 class="cert-name">Gen AI: Beyond the Chatbot</h3>
+        <p class="cert-date" data-i18n="cert1_date">Emitido em 26 nov 2026</p>
+      </a>
+      <a class="cert-card" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/30030934" target="_blank" rel="noopener">
+        <img class="cert-icon" src="assets/certs/gcp-gen-ai-foundational-concepts.png" alt="Badge: Gen AI: Unlock Foundational Concepts" width="48" height="48" loading="lazy">
+        <p class="cert-issuer">Google Cloud</p>
+        <h3 class="cert-name">Gen AI: Unlock Foundational Concepts</h3>
+        <p class="cert-date" data-i18n="cert2_date">Emitido em 30 nov 2026</p>
+      </a>
+    </div>
+    <a class="cert-profile" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb" target="_blank" rel="noopener" data-i18n="cert_cta">Ver perfil completo no Google Cloud Skills Boost →</a>
+
+    <p class="cert-subhead" data-i18n="cert_other_title">Outras certificações</p>
+    <div class="cert-grid cert-grid--secondary">
+      <a class="cert-card cert-card--secondary" href="https://learn.mongodb.com/c/NZ9xW6OPWf-Ogc3-i1tqGg" target="_blank" rel="noopener">
+        <p class="cert-issuer">MongoDB University</p>
+        <h3 class="cert-name">M101J: MongoDB for Java Developers</h3>
+        <p class="cert-date" data-i18n="cert3_date">Concluído em mar 2017</p>
+        <p class="cert-link" data-i18n="cert_view">Ver certificado →</p>
+      </a>
+      <a class="cert-card cert-card--secondary" href="https://www.scrumstudy.com/certification/verify?type=SFC&number=562875" target="_blank" rel="noopener">
+        <p class="cert-issuer">SCRUMstudy</p>
+        <h3 class="cert-name">Scrum Fundamentals Certified (SFC)</h3>
+        <p class="cert-date" data-i18n="cert4_date">Obtido em 9 jan 2017 · ID 562875</p>
+        <p class="cert-link" data-i18n="cert_view">Ver certificado →</p>
+      </a>
     </div>
   </div>
 </section>
@@ -861,6 +921,7 @@ const i18n = {
 "nav_ai": "IA",
 "nav_project": "Projetos",
 "nav_skills": "Skills",
+"nav_cert": "Certificações",
 "nav_contact": "Contato",
 "hero_eyebrow": "Executivo de Engenharia",
 "hero_domains": "Comercial &thinsp;·&thinsp; Marketplace &thinsp;·&thinsp; Pagamentos &thinsp;·&thinsp; Crédito &thinsp;·&thinsp; Dados",
@@ -1020,6 +1081,16 @@ const i18n = {
 "edu1": "Mestrado em Engenharia Elétrica (não concluído), Mackenzie",
 "edu2": "MBA em Arquitetura J2EE, FIAP",
 "edu3": "Bacharelado em Ciência da Computação, São Judas Tadeu",
+"cert_eyebrow": "Certificações",
+"cert_title": "Google Cloud e IA generativa",
+"cert_sub": "Credenciais em formação contínua no Google Cloud Skills Boost, com foco em Google Cloud e IA generativa.",
+"cert1_date": "Emitido em 26 nov 2026",
+"cert2_date": "Emitido em 30 nov 2026",
+"cert_cta": "Ver perfil completo no Google Cloud Skills Boost →",
+"cert_other_title": "Outras certificações",
+"cert3_date": "Concluído em mar 2017",
+"cert4_date": "Obtido em 9 jan 2017 · ID 562875",
+"cert_view": "Ver certificado →",
 "ct_eyebrow": "Contato",
 "ct_title": "Vamos conversar",
 "ct_sub": "Gosto de boas conversas sobre liderança de engenharia, modernização de plataformas críticas e IA aplicada.",
@@ -1055,6 +1126,7 @@ const i18n = {
 "nav_ai": "AI",
 "nav_project": "Projects",
 "nav_skills": "Skills",
+"nav_cert": "Certifications",
 "nav_contact": "Contact",
 "hero_eyebrow": "Engineering Executive",
 "hero_domains": "Commerce &thinsp;·&thinsp; Marketplace &thinsp;·&thinsp; Payments &thinsp;·&thinsp; Credit &thinsp;·&thinsp; Data",
@@ -1214,6 +1286,16 @@ const i18n = {
 "edu1": "Master’s studies in Electrical Engineering (not completed), Mackenzie",
 "edu2": "MBA in J2EE Architecture, FIAP",
 "edu3": "B.Sc. in Computer Science, São Judas Tadeu",
+"cert_eyebrow": "Certifications",
+"cert_title": "Google Cloud & Generative AI",
+"cert_sub": "Credentials in continuous progress on Google Cloud Skills Boost, focused on Google Cloud and generative AI.",
+"cert1_date": "Issued Nov 26, 2026",
+"cert2_date": "Issued Nov 30, 2026",
+"cert_cta": "View full profile on Google Cloud Skills Boost →",
+"cert_other_title": "Other certifications",
+"cert3_date": "Completed Mar 2017",
+"cert4_date": "Issued Jan 9, 2017 · ID 562875",
+"cert_view": "View certificate →",
 "ct_eyebrow": "Contact",
 "ct_title": "Let’s talk",
 "ct_sub": "I enjoy good conversations about engineering leadership, modernizing critical platforms and applied AI.",
