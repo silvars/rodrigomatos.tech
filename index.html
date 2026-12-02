@@ -326,6 +326,12 @@
     .cert-profile { display: inline-flex; align-items: center; gap: 6px; margin-top: 36px; font-weight: 650; color: var(--brand-text); text-decoration: none; }
     .cert-profile:hover { color: var(--orange-ink); }
     .cert-subhead { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--rule); font-size: .85rem; font-weight: 650; letter-spacing: .02em; text-transform: uppercase; color: var(--muted); }
+    .cert-subhead--first { margin-top: 44px; padding-top: 0; border-top: 0; }
+    .cert-grid--tight { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+    .cert-card--compact { padding: 18px 20px; }
+    .cert-card--compact .cert-issuer { margin-top: 14px; }
+    .cert-card--compact .cert-name { font-size: 1rem; margin-top: 4px; }
+    .cert-card--compact .cert-date { margin-top: 6px; }
     .cert-grid--secondary { margin-top: 20px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
     .cert-card--secondary { padding: 18px 20px; }
     .cert-card--secondary .cert-issuer { margin-top: 14px; }
@@ -819,40 +825,53 @@
 <section id="certifications">
   <div class="wrap">
     <p class="kicker" data-i18n="cert_eyebrow">Certificações</p>
-    <h2 class="display" data-i18n="cert_title">Google Cloud e IA generativa</h2>
-    <p class="lede" data-i18n="cert_sub">Credenciais em formação contínua no Google Cloud Skills Boost, com foco em Google Cloud e IA generativa.</p>
-    <div class="cert-grid">
-      <a class="cert-card" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/29957420" target="_blank" rel="noopener">
+    <h2 class="display" data-i18n="cert_title">Google Cloud Skills Boost</h2>
+    <p class="lede" data-i18n="cert_sub">Credenciais em formação contínua no Google Cloud Skills Boost, organizadas por área de foco.</p>
+
+    <p class="cert-subhead cert-subhead--first" data-i18n="cert_genai_title">IA generativa</p>
+    <div class="cert-grid cert-grid--tight">
+      <a class="cert-card cert-card--compact" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/29957420" target="_blank" rel="noopener">
         <img class="cert-icon" src="assets/certs/gcp-gen-ai-beyond-chatbot.png" alt="Badge: Gen AI: Beyond the Chatbot" width="48" height="48" loading="lazy">
         <p class="cert-issuer">Google Cloud</p>
         <h3 class="cert-name">Gen AI: Beyond the Chatbot</h3>
         <p class="cert-date" data-i18n="cert1_date">Emitido em 26 nov 2026</p>
       </a>
-      <a class="cert-card" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/30030934" target="_blank" rel="noopener">
+      <a class="cert-card cert-card--compact" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/30030934" target="_blank" rel="noopener">
         <img class="cert-icon" src="assets/certs/gcp-gen-ai-foundational-concepts.png" alt="Badge: Gen AI: Unlock Foundational Concepts" width="48" height="48" loading="lazy">
         <p class="cert-issuer">Google Cloud</p>
         <h3 class="cert-name">Gen AI: Unlock Foundational Concepts</h3>
         <p class="cert-date" data-i18n="cert2_date">Emitido em 30 nov 2026</p>
       </a>
-      <a class="cert-card" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/30038716" target="_blank" rel="noopener">
+      <a class="cert-card cert-card--compact" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/30038716" target="_blank" rel="noopener">
         <img class="cert-icon" src="assets/certs/gcp-gen-ai-navigate-landscape.png" alt="Badge: Gen AI: Navigate the Landscape" width="48" height="48" loading="lazy">
         <p class="cert-issuer">Google Cloud</p>
         <h3 class="cert-name">Gen AI: Navigate the Landscape</h3>
         <p class="cert-date" data-i18n="cert5_date">Emitido em 30 nov 2026</p>
       </a>
-      <a class="cert-card" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/30058476" target="_blank" rel="noopener">
+      <a class="cert-card cert-card--compact" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/30058476" target="_blank" rel="noopener">
         <img class="cert-icon" src="assets/certs/gcp-gen-ai-apps-transform-work.png" alt="Badge: Gen AI Apps: Transform Your Work" width="48" height="48" loading="lazy">
         <p class="cert-issuer">Google Cloud</p>
         <h3 class="cert-name">Gen AI Apps: Transform Your Work</h3>
         <p class="cert-date" data-i18n="cert7_date">Emitido em 1 dez 2026</p>
       </a>
-      <a class="cert-card" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/30062804" target="_blank" rel="noopener">
+      <a class="cert-card cert-card--compact" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/30062804" target="_blank" rel="noopener">
         <img class="cert-icon" src="assets/certs/gcp-gen-ai-agents-transform-org.png" alt="Badge: Gen AI Agents: Transform Your Organization" width="48" height="48" loading="lazy">
         <p class="cert-issuer">Google Cloud</p>
         <h3 class="cert-name">Gen AI Agents: Transform Your Organization</h3>
         <p class="cert-date" data-i18n="cert8_date">Emitido em 1 dez 2026</p>
       </a>
     </div>
+
+    <p class="cert-subhead" data-i18n="cert_cloud_title">Nuvem e transformação digital</p>
+    <div class="cert-grid">
+      <a class="cert-card" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/30084480" target="_blank" rel="noopener">
+        <img class="cert-icon" src="assets/certs/gcp-digital-transformation.png" alt="Badge: Digital Transformation with Google Cloud" width="48" height="48" loading="lazy">
+        <p class="cert-issuer">Google Cloud</p>
+        <h3 class="cert-name">Digital Transformation with Google Cloud</h3>
+        <p class="cert-date" data-i18n="cert9_date">Emitido em 2 dez 2026</p>
+      </a>
+    </div>
+
     <a class="cert-profile" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb" target="_blank" rel="noopener" data-i18n="cert_cta">Ver perfil completo no Google Cloud Skills Boost →</a>
 
     <p class="cert-subhead" data-i18n="cert_other_title">Outras certificações</p>
@@ -1111,13 +1130,16 @@ const i18n = {
 "edu2": "MBA em Arquitetura J2EE, FIAP",
 "edu3": "Bacharelado em Ciência da Computação, São Judas Tadeu",
 "cert_eyebrow": "Certificações",
-"cert_title": "Google Cloud e IA generativa",
-"cert_sub": "Credenciais em formação contínua no Google Cloud Skills Boost, com foco em Google Cloud e IA generativa.",
+"cert_title": "Google Cloud Skills Boost",
+"cert_sub": "Credenciais em formação contínua no Google Cloud Skills Boost, organizadas por área de foco.",
+"cert_genai_title": "IA generativa",
 "cert1_date": "Emitido em 26 nov 2026",
 "cert2_date": "Emitido em 30 nov 2026",
 "cert5_date": "Emitido em 30 nov 2026",
 "cert7_date": "Emitido em 1 dez 2026",
 "cert8_date": "Emitido em 1 dez 2026",
+"cert_cloud_title": "Nuvem e transformação digital",
+"cert9_date": "Emitido em 2 dez 2026",
 "cert_cta": "Ver perfil completo no Google Cloud Skills Boost →",
 "cert_other_title": "Outras certificações",
 "cert3_date": "Concluído em mar 2017",
@@ -1321,13 +1343,16 @@ const i18n = {
 "edu2": "MBA in J2EE Architecture, FIAP",
 "edu3": "B.Sc. in Computer Science, São Judas Tadeu",
 "cert_eyebrow": "Certifications",
-"cert_title": "Google Cloud & Generative AI",
-"cert_sub": "Credentials in continuous progress on Google Cloud Skills Boost, focused on Google Cloud and generative AI.",
+"cert_title": "Google Cloud Skills Boost",
+"cert_sub": "Credentials in continuous progress on Google Cloud Skills Boost, organized by focus area.",
+"cert_genai_title": "Generative AI",
 "cert1_date": "Issued Nov 26, 2026",
 "cert2_date": "Issued Nov 30, 2026",
 "cert5_date": "Issued Nov 30, 2026",
 "cert7_date": "Issued Dec 1, 2026",
 "cert8_date": "Issued Dec 1, 2026",
+"cert_cloud_title": "Cloud & digital transformation",
+"cert9_date": "Issued Dec 2, 2026",
 "cert_cta": "View full profile on Google Cloud Skills Boost →",
 "cert_other_title": "Other certifications",
 "cert3_date": "Completed Mar 2017",
