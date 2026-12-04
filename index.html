@@ -325,6 +325,8 @@
     .cert-date { margin-top: 10px; font-size: .85rem; color: var(--muted); }
     .cert-profile { display: inline-flex; align-items: center; gap: 6px; margin-top: 36px; font-weight: 650; color: var(--brand-text); text-decoration: none; }
     .cert-profile:hover { color: var(--orange-ink); }
+    .cert-league { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; font-size: .85rem; font-weight: 600; color: var(--muted); }
+    .cert-league-icon { width: 20px; height: 20px; object-fit: contain; }
     .cert-subhead { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--rule); font-size: .85rem; font-weight: 650; letter-spacing: .02em; text-transform: uppercase; color: var(--muted); }
     .cert-subhead--first { margin-top: 44px; padding-top: 0; border-top: 0; }
     .cert-grid--tight { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
@@ -827,6 +829,10 @@
     <p class="kicker" data-i18n="cert_eyebrow">Certificações</p>
     <h2 class="display" data-i18n="cert_title">Google Cloud Skills Boost</h2>
     <p class="lede" data-i18n="cert_sub">Credenciais em formação contínua no Google Cloud Skills Boost, organizadas por área de foco.</p>
+    <p class="cert-league">
+      <img class="cert-league-icon" src="assets/certs/gcsb-silver-league.png" alt="" width="20" height="20" loading="lazy">
+      <span data-i18n="cert_league">Silver League no Google Cloud Skills Boost</span>
+    </p>
 
     <p class="cert-subhead cert-subhead--first" data-i18n="cert_genai_title">IA generativa</p>
     <div class="cert-grid cert-grid--tight">
@@ -869,6 +875,12 @@
         <p class="cert-issuer">Google Cloud</p>
         <h3 class="cert-name">Digital Transformation with Google Cloud</h3>
         <p class="cert-date" data-i18n="cert9_date">Emitido em 2 dez 2026</p>
+      </a>
+      <a class="cert-card" href="https://www.skills.google/public_profiles/a14cba63-9e1b-40d7-85bd-a3700f64a2fb/badges/30123806" target="_blank" rel="noopener">
+        <img class="cert-icon" src="assets/certs/gcp-exploring-data-transformation.png" alt="Badge: Exploring Data Transformation with Google Cloud" width="48" height="48" loading="lazy">
+        <p class="cert-issuer">Google Cloud</p>
+        <h3 class="cert-name">Exploring Data Transformation with Google Cloud</h3>
+        <p class="cert-date" data-i18n="cert10_date">Emitido em 4 dez 2026</p>
       </a>
     </div>
 
@@ -1132,6 +1144,7 @@ const i18n = {
 "cert_eyebrow": "Certificações",
 "cert_title": "Google Cloud Skills Boost",
 "cert_sub": "Credenciais em formação contínua no Google Cloud Skills Boost, organizadas por área de foco.",
+"cert_league": "Silver League no Google Cloud Skills Boost",
 "cert_genai_title": "IA generativa",
 "cert1_date": "Emitido em 26 nov 2026",
 "cert2_date": "Emitido em 30 nov 2026",
@@ -1140,6 +1153,7 @@ const i18n = {
 "cert8_date": "Emitido em 1 dez 2026",
 "cert_cloud_title": "Nuvem e transformação digital",
 "cert9_date": "Emitido em 2 dez 2026",
+"cert10_date": "Emitido em 4 dez 2026",
 "cert_cta": "Ver perfil completo no Google Cloud Skills Boost →",
 "cert_other_title": "Outras certificações",
 "cert3_date": "Concluído em mar 2017",
@@ -1345,6 +1359,7 @@ const i18n = {
 "cert_eyebrow": "Certifications",
 "cert_title": "Google Cloud Skills Boost",
 "cert_sub": "Credentials in continuous progress on Google Cloud Skills Boost, organized by focus area.",
+"cert_league": "Silver League on Google Cloud Skills Boost",
 "cert_genai_title": "Generative AI",
 "cert1_date": "Issued Nov 26, 2026",
 "cert2_date": "Issued Nov 30, 2026",
@@ -1353,6 +1368,7 @@ const i18n = {
 "cert8_date": "Issued Dec 1, 2026",
 "cert_cloud_title": "Cloud & digital transformation",
 "cert9_date": "Issued Dec 2, 2026",
+"cert10_date": "Issued Dec 4, 2026",
 "cert_cta": "View full profile on Google Cloud Skills Boost →",
 "cert_other_title": "Other certifications",
 "cert3_date": "Completed Mar 2017",
