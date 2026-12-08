@@ -72,7 +72,7 @@ Execução em 08/12/2026, `node _dev/genai-leader/tests/run-tests.mjs`, Chromium
 | E1 | Passou | Funciona com localStorage bloqueado |
 | E2 | Passou | Erro de carga mostra mensagem e "Try again" |
 | E3 | Passou | 8 simulados seguidos, sem repetir dentro do simulado |
-| E4 | Não automatizado | Recarregar volta à tela inicial do simulado (verificado manualmente) |
+| E4 | Não testado | Sem teste automatizado; o simulado fica só em memória, então recarregar volta ao início. Conferir manualmente antes do merge |
 | L1 | Passou | 390 px sem rolagem lateral (início, guia, simulado, resultado) |
 | L2 | Passou | 1280 px sem rolagem lateral |
 | S1 | Passou | Nenhuma credencial no diff |
