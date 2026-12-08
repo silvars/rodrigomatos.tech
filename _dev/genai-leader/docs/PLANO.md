@@ -26,7 +26,7 @@
 | 6 | Simulado | `simulado/index.html`, `assets/quiz.js` | 20 questões 6/7/4/3, feedback, resultado, desbloqueio | Feito | ver log |
 | 7 | Atalho curto | `genai-leader/index.html` | `/genai-leader/` redireciona | Feito | ver log |
 | 8 | Testes automatizados | `_dev/genai-leader/tests/*` | Todos passam; resultados no plano de testes | Feito | ver log |
-| 9 | Entrega | branch `dev` | Rodrigo revisa e faz o merge para `main` | Aguardando Rodrigo | — |
+| 9 | Entrega | branch `dev` | Rodrigo revisa e faz o merge para `main` | Push na dev feito; PR e merge com o Rodrigo | ver log |
 
 ## Fora do escopo
 - Backend para validar respostas (proteção total do banco).
