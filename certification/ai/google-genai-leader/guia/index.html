@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Guia por domínio: Generative AI Leader | Rodrigo Matos</title>
+<meta name="description" content="O que a certificação Google Cloud Generative AI Leader cobra e os resumos oficiais não trazem, organizado pelos quatro domínios da prova.">
+<link rel="canonical" href="https://rodrigomatos.tech/certification/ai/google-genai-leader/guia/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Generative AI Leader: o que os resumos não cobrem">
+<meta property="og:description" content="Guia por domínio para a certificação Google Cloud Generative AI Leader. Material independente.">
+<meta property="og:image" content="https://rodrigomatos.tech/certification/ai/google-genai-leader/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffffff'/%3E%3Ccircle cx='20' cy='20' r='9' fill='%234285F4'/%3E%3Ccircle cx='44' cy='20' r='9' fill='%23EA4335'/%3E%3Ccircle cx='20' cy='44' r='9' fill='%23FBBC04'/%3E%3Ccircle cx='44' cy='44' r='9' fill='%2334A853'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/hub.css">
+<style>
+.ghead{padding-block:clamp(28px,4vw,52px) 8px}
+.jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.jump a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:14px;font-weight:500}
+.jump a:hover{background:var(--soft)}
+.jump i{width:9px;height:9px;border-radius:50%;display:block}
+.dom{border-top:1px solid var(--line);scroll-margin-top:60px}
+.dtag{color:#fff}.dtag.cb{background:var(--b)}.dtag.cg{background:var(--g)}.dtag.cy{background:var(--y);color:#202124}.dtag.cr{background:var(--r)}
+.dt{margin:10px 0 6px;font-size:clamp(26px,3.6vw,34px)}
+.intro{font-size:17px;color:var(--mute);max-width:72ch;margin-bottom:18px}
+.dom .card{border-radius:16px;font-size:15px;line-height:1.5}
+.dom .card h2{font-size:17px;margin-bottom:10px;letter-spacing:0}
+.dom .card p{margin-bottom:8px}
+.dom .card ul{padding-left:18px;margin:0}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stack{display:flex;flex-direction:column;gap:14px}
+.full{grid-column:1/-1}
+.cols.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 18px}
+.row{display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start;margin-bottom:10px}
+.row:last-child{margin-bottom:0}
+.t{color:var(--link);font-weight:700}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;text-align:center}
+.five .ic{margin:0 auto 8px;width:44px;height:44px}
+.five .ic svg{width:21px;height:21px}
+.five b{display:block;margin-bottom:2px}
+.five small{display:block;font-size:13.5px;line-height:1.4;color:var(--mute)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair>div{background:var(--soft);border-radius:12px;padding:12px 14px}
+.map{display:grid;gap:2px}
+.map div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dotted var(--line);padding:6px 0}
+.map div span:last-child{font-weight:700;text-align:right}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.steps div{background:var(--soft);border-radius:12px;padding:12px;font-size:14px;line-height:1.4}
+.steps div b{display:block;margin-bottom:2px}
+.steps .n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;color:#fff;font-size:12px;font-weight:700;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px}
+.temp{height:12px;border-radius:6px;background:linear-gradient(90deg,var(--b),var(--g),var(--y),var(--r));margin:8px 0 4px}
+.tl{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute)}
+.trap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.trap div{background:var(--soft);border-radius:12px;padding:12px;font-size:14px;line-height:1.4}
+.trap b{display:block;color:var(--r-ink);margin-bottom:2px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+@media (max-width:860px){.cols.three{grid-template-columns:repeat(2,minmax(0,1fr))}.five{grid-template-columns:repeat(3,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.trap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:680px){.cols,.cols.three,.pair{grid-template-columns:minmax(0,1fr)}.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.trap,.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="home" href="/">← rodrigomatos.tech</a>
+  <nav class="nav" aria-label="Seções">
+    <a href="../">Início</a>
+    <a href="./" aria-current="page">Guia</a>
+    <a href="../simulado/">Simulado</a>
+  </nav>
+</div></header>
+<main>
+<section class="ghead"><div class="wrap">
+  <p class="brand"><span class="dots"><i></i><i></i><i></i><i></i></span> Guia complementar · Generative AI Leader</p>
+  <h1>O que os resumos oficiais não cobrem</h1>
+  <p class="lede">Os cinco resumos do learning path são uma ótima base, mas o guia do exame cobra mais coisa. Aqui está só o que ficou de fora, organizado pelos quatro domínios da prova. Leia junto com os cursos oficiais.</p>
+  <div class="cta"><a class="btn" href="Gen_AI_Leader_guia_complementar.pdf" download>Baixar em PDF</a><a class="btn ghost" href="../simulado/">Testar no simulado</a></div>
+  <nav class="jump" aria-label="Domínios">
+    <a href="#d1"><i style="background:var(--b)"></i>1 · Fundamentos · 30%</a>
+    <a href="#d2"><i style="background:var(--g)"></i>2 · Google Cloud · 35%</a>
+    <a href="#d3"><i style="background:var(--y)"></i>3 · Técnicas · 20%</a>
+    <a href="#d4"><i style="background:var(--r)"></i>4 · Estratégia · 15%</a>
+  </nav>
+  <p class="note" style="margin-top:18px"><b style="color:var(--ink)">Nome novo, mesmo conceito.</b> Em abril de 2026 o Vertex AI evoluiu para Gemini Enterprise Agent Platform, ou só Agent Platform. O guia do exame já usa os nomes novos.</p>
+</div></section>
+<section class="dom" id="d1"><div class="wrap"><span class="tag dtag cb">Domínio 1 · 30% da prova</span>
+
+<h2 class="dt">Modelos, dados e escolhas</h2>
+<p class="intro">Os resumos explicam o que é um modelo de fundação. A prova também pergunta qual modelo do Google usar e como escolher entre eles.</p>
+<div class="card" style="margin-bottom:14px"><h2>Modelos de fundação do Google</h2>
+<div class="five">
+<div><div class="ic cb"><i data-i="spark"></i></div><b>Gemini</b><small>Multimodal: texto, imagem, áudio, vídeo e código. Assistente geral.</small></div>
+<div><div class="ic cg"><i data-i="open"></i></div><b>Gemma</b><small>Família aberta e leve. Customizável, roda no seu ambiente.</small></div>
+<div><div class="ic cy"><i data-i="image"></i></div><b>Imagen</b><small>Texto para imagem fotorrealista. Anúncios e mockups.</small></div>
+<div><div class="ic cr"><i data-i="video"></i></div><b>Veo</b><small>Vídeo a partir de texto ou imagem. Não lê dados ao vivo.</small></div>
+<div><div class="ic cb"><i data-i="phone"></i></div><b>Gemini Nano</b><small>Compacto, roda no dispositivo, mesmo offline.</small></div>
+</div></div>
+<div class="cols">
+<div class="stack">
+<div class="card"><h2>Como escolher o modelo certo</h2>
+<div class="row"><div class="ic cb"><i data-i="layers"></i></div><div><b>Modalidade:</b> que tipo de dado entra e sai?</div></div>
+<div class="row"><div class="ic cr"><i data-i="doc"></i></div><div><b>Janela de contexto:</b> quanto conteúdo cabe numa só chamada? Conta para contratos e relatórios longos.</div></div>
+<div class="row"><div class="ic cy"><i data-i="shield"></i></div><div><b>Segurança, disponibilidade e confiabilidade</b> para uso em produção.</div></div>
+<div class="row"><div class="ic cg"><i data-i="coin"></i></div><div><b>Custo e desempenho:</b> nem sempre o maior modelo é o melhor.</div></div>
+<div class="row"><div class="ic cb"><i data-i="tune"></i></div><div><b>Ajuste fino e personalização:</b> dá para adaptar ao seu domínio?</div></div>
+</div>
+<div class="card"><h2>Termos que também caem</h2>
+<p><b>Multimodal:</b> processa mais de um tipo de dado ao mesmo tempo.</p>
+<p><b>Modelo de difusão:</b> gera imagens revertendo um processo de ruído.</p>
+<p><b>Ajuste de comando:</b> adapta o modelo a uma tarefa sem retreiná-lo inteiro.</p>
+<p style="margin:0"><b>Preditiva x generativa:</b> "prever a demanda" é preditiva; "escrever a descrição do produto" é generativa.</p></div>
+</div>
+<div class="stack">
+<div class="card"><h2>Dados rotulados ou não rotulados</h2>
+<div class="pair"><div><b>Rotulados</b><br>Cada exemplo já tem a resposta. E-mails marcados como "cobrança" ou "entrega".</div><div><b>Não rotulados</b><br>Dados brutos, sem resposta. A maior parte dos dados de treino de um modelo de fundação.</div></div>
+<p style="margin-top:8px">Além de precisão, completude, consistência e relevância, o guia cita <b>disponibilidade, custo e formato</b> como características de qualidade e acesso.</p></div>
+<div class="card"><h2>Ciclo de ML com ferramentas Google Cloud</h2>
+<div class="row"><div class="ic cb"><i data-i="in"></i></div><div><b>Ingestão e preparo</b><br>Cloud Storage, BigQuery, Pub/Sub, Dataflow</div></div>
+<div class="row"><div class="ic cr"><i data-i="cycle"></i></div><div><b>Treino</b><br>Agent Platform: AutoML, treino próprio, Model Garden</div></div>
+<div class="row"><div class="ic cy"><i data-i="up"></i></div><div><b>Implantação</b><br>Endpoints da Agent Platform, Cloud Run, GKE</div></div>
+<div class="row"><div class="ic cg"><i data-i="eye"></i></div><div><b>Gestão</b><br>Model Registry, Model Monitoring, Feature Store, Pipelines</div></div>
+<p style="margin:6px 0 0;color:var(--mute)">O monitoramento detecta drift e alerta. Ele não retreina o modelo sozinho.</p></div>
+</div>
+</div>
+
+</div></section>
+<section class="dom" id="d2"><div class="wrap"><span class="tag dtag cg">Domínio 2 · 35% da prova</span>
+
+<h2 class="dt">Google Cloud: além dos produtos</h2>
+<p class="intro">É o maior domínio da prova. Os resumos apresentam os produtos; aqui ficam os diferenciais do Google Cloud, as opções de RAG e as APIs que os agentes usam como ferramentas.</p>
+<div class="card" style="margin-bottom:14px"><h2>Por que Google Cloud para IA generativa</h2>
+<div class="five">
+<div><div class="ic cb"><i data-i="chip"></i></div><b>Infraestrutura</b><small>TPUs próprias, GPUs, hipercomputador de IA e data centers.</small></div>
+<div><div class="ic cg"><i data-i="open"></i></div><b>Aberto</b><small>Model Garden com mais de 200 modelos: Google, terceiros e abertos. Sem lock-in.</small></div>
+<div><div class="ic cy"><i data-i="lock"></i></div><b>Seus dados</b><small>Segurança, privacidade e governança sob seu controle.</small></div>
+<div><div class="ic cr"><i data-i="people"></i></div><b>Democratização</b><small>Pouco ou nenhum código, modelos pré-treinados e APIs.</small></div>
+<div><div class="ic cb"><i data-i="building"></i></div><b>Para empresas</b><small>Responsável, seguro, privado, confiável e escalável.</small></div>
+</div></div>
+<div class="cols">
+<div class="stack">
+<div class="card"><h2>Google AI Studio ou Agent Studio?</h2>
+<div class="pair"><div><b>Google AI Studio</b><br>Gratuito. Para prototipar rápido com a API Gemini.</div><div><b>Agent Studio</b><br>Na Agent Platform. Para produção em escala, com governança.</div></div></div>
+<div class="card"><h2>Gemini além do app</h2>
+<p><b>Gemini Advanced:</b> o app Gemini com recursos e modelos mais avançados.</p>
+<p style="margin:0"><b>Gemini Enterprise:</b> busca e agentes sobre os dados internos da empresa, com pesquisa multimodal, API do Gemini Notebook e habilidades agênticas personalizadas.</p></div>
+<div class="card"><h2>Três jeitos de fazer RAG</h2>
+<div class="row"><div class="ic cg"><i data-i="search"></i></div><div><b>RAG pré-configurada</b> com Agent Search: rápido e gerenciado.</div></div>
+<div class="row"><div class="ic cb"><i data-i="code"></i></div><div><b>APIs de RAG:</b> você monta o próprio pipeline.</div></div>
+<div class="row"><div class="ic cy"><i data-i="globe"></i></div><div><b>Grounding com a Pesquisa Google:</b> para fatos recentes e públicos.</div></div></div>
+</div>
+<div class="card"><h2>APIs prontas como ferramentas de agentes</h2>
+<p style="color:var(--mute)">Se o agente precisa de…</p>
+<div class="map" style="grid-template-columns:1fr">
+<div><span>Guardar e ler arquivos</span><span>Cloud Storage</span></div>
+<div><span>Consultar dados</span><span>Bancos de dados</span></div>
+<div><span>Executar lógica sob demanda</span><span>Cloud Functions, Cloud Run</span></div>
+<div><span>Transformar fala em texto</span><span>Speech-to-Text</span></div>
+<div><span>Transformar texto em fala</span><span>Text-to-Speech</span></div>
+<div><span>Traduzir texto</span><span>Translation</span></div>
+<div><span>Traduzir PDF e Word mantendo o layout</span><span>Document Translation</span></div>
+<div><span>Extrair dados de notas e formulários</span><span>Document AI</span></div>
+<div><span>Analisar imagens</span><span>Cloud Vision</span></div>
+<div><span>Marcar e categorizar vídeos</span><span>Video Intelligence</span></div>
+<div><span>Sentimento e entidades em texto</span><span>Natural Language</span></div>
+<div><span>Encontrar outras APIs</span><span>Biblioteca de APIs</span></div>
+</div>
+<p style="margin:8px 0 0;color:var(--mute)">Tipos de agente para reconhecer: conversacional, workflow, código, dados, criativo e de produtividade. Agentes podem ser determinísticos, generativos ou híbridos.</p></div>
+</div>
+
+</div></section>
+<section class="dom" id="d3"><div class="wrap"><span class="tag dtag cy">Domínio 3 · 20% da prova</span>
+
+<h2 class="dt">Melhorar a resposta do modelo</h2>
+<p class="intro">Os resumos ensinam técnicas de comando e RAG. A prova começa antes: qual é a limitação? E termina depois: como manter o modelo bom em produção?</p>
+<div class="card" style="margin-bottom:14px"><h2>Limitações dos modelos de fundação e como tratar cada uma</h2>
+<div class="cols three">
+<div class="row"><div class="ic cr"><i data-i="alert"></i></div><div><b>Alucinação</b><br>Inventa com confiança. <span class="t">Grounding, RAG, pedir fontes.</span></div></div>
+<div class="row"><div class="ic cb"><i data-i="clock"></i></div><div><b>Limite de conhecimento</b><br>Não sabe o que veio depois do treino. <span class="t">RAG, Pesquisa Google.</span></div></div>
+<div class="row"><div class="ic cy"><i data-i="db"></i></div><div><b>Dependência de dados</b><br>É tão bom quanto seus dados. <span class="t">Qualidade, ajuste fino.</span></div></div>
+<div class="row"><div class="ic cg"><i data-i="scale"></i></div><div><b>Viés</b><br>Reproduz desequilíbrios. <span class="t">Dados diversos, auditoria.</span></div></div>
+<div class="row"><div class="ic cr"><i data-i="people"></i></div><div><b>Imparcialidade</b><br>Trata grupos de forma desigual. <span class="t">Avaliação, HITL.</span></div></div>
+<div class="row"><div class="ic cb"><i data-i="edge"></i></div><div><b>Casos extremos</b><br>Falha em entradas raras. <span class="t">Testes, revisão humana.</span></div></div>
+</div></div>
+<div class="cols">
+<div class="stack">
+<div class="card"><h2>Embasamento: de onde vem a verdade</h2>
+<div class="row"><div class="ic cb"><i data-i="building"></i></div><div><b>Dados da empresa:</b> políticas, manuais, catálogo.</div></div>
+<div class="row"><div class="ic cg"><i data-i="link"></i></div><div><b>Dados de terceiros:</b> bases licenciadas ou de parceiros.</div></div>
+<div class="row"><div class="ic cy"><i data-i="globe"></i></div><div><b>Dados globais:</b> grounding com a Pesquisa Google.</div></div></div>
+<div class="card"><h2>Ajuste fino ou RAG?</h2>
+<div class="pair"><div><b>Ajuste fino</b><br>Tarefa ou estilo estável, com bons exemplos rotulados.</div><div><b>RAG</b><br>Informação que muda com frequência, sem retreinar.</div></div>
+<p style="margin:8px 0 0">A política de devolução muda toda semana? <b>RAG.</b></p></div>
+<div class="card"><h2>Human in the loop (HITL)</h2>
+<p style="margin:0">Pessoas revisam antes ou depois da geração. Use em moderação de conteúdo, saúde, finanças e decisões de alto risco.</p></div>
+</div>
+<div class="stack">
+<div class="card"><h2>Parâmetros que controlam a resposta</h2>
+<p><b>Temperatura</b></p>
+<div class="temp"></div><div class="tl"><span>Baixa: consistente, factual</span><span>Alta: criativa, variada</span></div>
+<p style="margin-top:8px"><b>Top-p:</b> considera só os tokens mais prováveis até somar a probabilidade p.</p>
+<p><b>Token:</b> pedaço de texto. Define custo e limite.</p>
+<p><b>Tamanho da resposta:</b> máximo de tokens gerados.</p>
+<p style="margin:0"><b>Configurações de segurança:</b> filtram conteúdo nocivo.</p></div>
+<div class="card"><h2>Monitorar e avaliar sempre</h2>
+<div class="chips"><span>Atualizações de modelo</span><span>KPIs</span><span>Patches de segurança</span><span>Controle de versão</span><span>Acompanhar performance</span><span>Detectar degradação</span><span>Feature Store</span><span>Métricas fixas entre versões</span><span>Avaliação humana e automática</span></div></div>
+</div>
+</div>
+
+</div></section>
+<section class="dom" id="d4"><div class="wrap"><span class="tag dtag cr">Domínio 4 · 15% da prova</span>
+
+<h2 class="dt">Implantar com segurança e responsabilidade</h2>
+<p class="intro">Os resumos falam de estratégia, SAIF e IA ética. O guia do exame detalha as etapas de implantação, as ferramentas de segurança e o que IA responsável significa na prática.</p>
+<div class="card" style="margin-bottom:14px"><h2>Do caso de uso à solução</h2>
+<div class="steps">
+<div><span class="n cb">1</span><b>Tipo de solução</b>Texto, imagem, código ou necessidade personalizada.</div>
+<div><span class="n cr">2</span><b>Fatores</b>Requisitos de negócio e restrições técnicas.</div>
+<div><span class="n cy">3</span><b>Escolha</b>A solução certa para a necessidade.</div>
+<div><span class="n cg">4</span><b>Integração</b>Pessoas, processos e sistemas.</div>
+<div><span class="n cb">5</span><b>Impacto</b>ROI, produtividade, qualidade e adoção.</div>
+</div></div>
+<div class="cols">
+<div class="card"><h2>IA segura</h2>
+<p>Segurança vale em <b>todo o ciclo de vida de ML</b>, contra ataques e uso indevido.</p>
+<div class="row"><div class="ic cr"><i data-i="shield"></i></div><div><b>SAIF:</b> framework do Google para gerenciar riscos de segurança em IA e ML.</div></div>
+<div class="row"><div class="ic cb"><i data-i="chip"></i></div><div><b>Segurança por design</b> na infraestrutura.</div></div>
+<div class="row"><div class="ic cg"><i data-i="key"></i></div><div><b>IAM:</b> quem acessa o quê, com o menor privilégio.</div></div>
+<div class="row"><div class="ic cy"><i data-i="eye"></i></div><div><b>Security Command Center:</b> visão central de postura e ameaças, mais monitoramento das cargas de trabalho.</div></div></div>
+<div class="card"><h2>IA responsável na prática</h2>
+<div class="row"><div class="ic cb"><i data-i="eye"></i></div><div><b>Transparência e explicabilidade:</b> dá para explicar por que o modelo decidiu assim?</div></div>
+<div class="row"><div class="ic cg"><i data-i="people"></i></div><div><b>Responsabilização:</b> pessoas e times claros respondem pelas decisões.</div></div>
+<div class="row"><div class="ic cy"><i data-i="scale"></i></div><div><b>Viés e imparcialidade:</b> nascem da qualidade dos dados. Achou viés? Pause e corrija.</div></div>
+<div class="row"><div class="ic cr"><i data-i="lock"></i></div><div><b>Privacidade:</b> colete só o necessário e mascare dados pessoais.</div></div>
+<div class="pair" style="margin-top:4px"><div><b>Anonimização</b><br>Busca impedir a reidentificação, mas cruzar com outras bases pode quebrá-la.</div><div><b>Pseudonimização</b><br>Troca identificadores por tokens que uma chave pode reverter.</div></div></div>
+</div>
+<div class="card" style="margin-top:14px"><h2>Pegadinhas que mais aparecem</h2>
+<div class="trap">
+<div><b>Absolutos</b>"Sempre", "garante" e "todos" costumam marcar a alternativa errada.</div>
+<div><b>Pergunta negativa</b>"Qual NÃO" e "menos provável": procure a única falsa.</div>
+<div><b>Temperatura não protege dados</b>Dado sensível pede DLP e mascaramento.</div>
+<div><b>Modelo maior não resolve</b>Falta de contexto do domínio se resolve com RAG e bons comandos.</div>
+<div><b>Adoção não é valor</b>Valor é resultado de negócio, medido de forma contínua.</div>
+<div><b>Criptografia sozinha</b>Ajuda muito, mas não garante conformidade.</div>
+</div></div>
+
+</div></section>
+<section><div class="wrap"><div class="cta"><a class="btn" href="../simulado/">Fazer um simulado</a><a class="btn ghost" href="../#cursos">Ver os cursos oficiais</a></div></div></section>
+</main>
+<footer><div class="wrap"><span>Rodrigo Matos · <a href="/">rodrigomatos.tech</a></span><span>Material independente, sem afiliação com o Google. Fontes: guia oficial do exame e documentação do Google Cloud.</span></div></footer>
+<script>
+{
+const P={
+check:'<path d="M5 12l5 5 9-10"/>',
+spark:'<path d="M12 3c.6 4.6 3.4 7.4 8 8-4.6.6-7.4 3.4-8 8-.6-4.6-3.4-7.4-8-8 4.6-.6 7.4-3.4 8-8z"/>',
+open:'<rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 7.7-1.5"/>',
+lock:'<rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>',
+image:'<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.6"/><path d="M21 16l-5-5-9 9"/>',
+video:'<rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/>',
+phone:'<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18h2"/>',
+layers:'<path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/>',
+doc:'<path d="M7 3h7l4 4v14H7z"/><path d="M10 12h5M10 16h5"/>',
+shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
+coin:'<circle cx="12" cy="12" r="8"/><path d="M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.5 0-2.5.8-2.5 2s1 1.6 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6.5v1.5M12 16v1.5"/>',
+tune:'<path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/>',
+in:'<path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 19h16"/>',
+cycle:'<path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/>',
+up:'<path d="M12 21V9M7 14l5-5 5 5"/><path d="M4 5h16"/>',
+eye:'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+chip:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
+people:'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14c2.8 0 5 2.2 5 5"/>',
+building:'<rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/>',
+search:'<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',
+code:'<path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/>',
+globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/>',
+alert:'<path d="M12 3l10 18H2z"/><path d="M12 10v4M12 17.5v.5"/>',
+clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+db:'<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/>',
+scale:'<path d="M12 4v16M6 20h12M4 8h16"/><path d="M4 8l-2 6h4zM20 8l-2 6h4z"/>',
+edge:'<path d="M3 20h18"/><path d="M5 20c2-8 4-12 7-12s5 4 7 12"/><circle cx="19" cy="6" r="1.5"/>',
+link:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+key:'<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/>'
+};
+document.querySelectorAll('i[data-i]').forEach(el=>{el.outerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+(P[el.dataset.i]||'')+'</svg>'});
+}
+</script>
+</body>
+</html>

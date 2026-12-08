@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Practice exam: Generative AI Leader | Rodrigo Matos</title>
+<meta name="description" content="20-question practice exam for the Google Cloud Generative AI Leader certification, weighted like the real exam, with feedback on every answer. Independent material.">
+<link rel="canonical" href="https://rodrigomatos.tech/certification/ai/google-genai-leader/simulado/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Generative AI Leader: practice exam">
+<meta property="og:description" content="20 questions weighted like the real exam, with feedback on every answer.">
+<meta property="og:image" content="https://rodrigomatos.tech/certification/ai/google-genai-leader/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffffff'/%3E%3Ccircle cx='20' cy='20' r='9' fill='%234285F4'/%3E%3Ccircle cx='44' cy='20' r='9' fill='%23EA4335'/%3E%3Ccircle cx='20' cy='44' r='9' fill='%23FBBC04'/%3E%3Ccircle cx='44' cy='44' r='9' fill='%2334A853'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/hub.css">
+<style>
+main .wrap{max-width:820px}
+.screen{padding-block:clamp(24px,4vw,44px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-bottom:10px}
+.track{height:6px;border-radius:3px;background:var(--soft);overflow:hidden;margin-bottom:22px}
+.track i{display:block;height:100%;background:var(--b);transition:width .25s}
+.qtext{font-size:clamp(19px,2.4vw,22px);line-height:1.4;font-weight:500;margin:0 0 18px;outline:none}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;text-align:left;width:100%;padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font-family:inherit;font-size:16px;line-height:1.45;cursor:pointer}
+.opt:hover:not([disabled]){border-color:var(--b);background:var(--tb)}
+.opt .l{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--soft);font-weight:700;font-size:14px}
+.opt[disabled]{cursor:default}
+.opt.ok{border-color:var(--g);background:var(--tg)}
+.opt.ok .l{background:var(--g);color:#fff}
+.opt.bad{border-color:var(--r);background:var(--tr)}
+.opt.bad .l{background:var(--r);color:#fff}
+.opt.dim{opacity:.55}
+.fb{margin-top:16px;border-radius:14px;padding:14px 16px;border-left:5px solid}
+.fb.ok{background:var(--tg);border-color:var(--g)}
+.fb.bad{background:var(--tr);border-color:var(--r)}
+.fb h3{margin:0 0 4px}
+.fb p{margin:0 0 6px}
+.next{display:flex;justify-content:flex-end;margin-top:18px}
+.intro-list{display:grid;gap:10px;margin:18px 0 22px;padding:0;list-style:none}
+.intro-list li{display:flex;gap:12px;align-items:center}
+.mix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0 22px}
+.mix div{border-radius:12px;padding:10px 12px;color:#fff;font-size:13px;font-weight:600}
+.mix b{display:block;font-size:24px}
+.mix .cy{color:#202124}
+.score{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.ring{width:150px;height:150px}
+.band{font-size:24px;font-weight:700;margin:0 0 4px}
+.rows{display:grid;gap:10px;margin-top:8px}
+.row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) auto;gap:12px;align-items:center;font-size:14.5px}
+.row .t{height:10px;border-radius:5px;background:var(--soft);overflow:hidden}
+.row .t i{display:block;height:100%}
+.row .v{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.miss{display:grid;gap:10px}
+.miss .card{padding:14px 16px}
+.miss .q{font-size:15px;margin:4px 0 8px}
+.miss .y{font-size:14px;color:var(--mute);margin:0}
+.unlock{display:flex;gap:14px;align-items:center}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.err{border:1px solid var(--r);background:var(--tr);border-radius:14px;padding:16px}
+@media (max-width:620px){
+  .score{grid-template-columns:minmax(0,1fr);justify-items:start}
+  .ring{width:120px;height:120px}
+  .row{grid-template-columns:minmax(0,1fr) auto}
+  .row .t{grid-column:1/-1;grid-row:2}
+  .mix{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="home" href="/">← rodrigomatos.tech</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="../">Início</a>
+    <a href="../guia/">Guia</a>
+    <a href="./" aria-current="page">Simulado</a>
+  </nav>
+</div></header>
+
+<main><div class="wrap">
+  <div id="app" class="screen" aria-live="polite">
+    <p class="sub">Loading questions…</p>
+  </div>
+</div></main>
+
+<footer><div class="wrap"><span>Rodrigo Matos · <a href="/">rodrigomatos.tech</a></span><span>Independent material, not affiliated with Google. Not real exam questions.</span></div></footer>
+
+<script src="../assets/progress.js"></script>
+<script src="../assets/quiz.js"></script>
+</body>
+</html>
