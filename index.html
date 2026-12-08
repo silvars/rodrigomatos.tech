@@ -103,9 +103,15 @@
     .nav-name { font-weight: 600; font-stretch: var(--wide); font-size: 1.05rem; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; margin-right: auto; white-space: nowrap; }
     .js .nav-name { opacity: 0; visibility: hidden; transform: translateY(4px); transition: opacity .25s, transform .25s, visibility .25s; }
     .js #nav.show-name .nav-name { opacity: 1; visibility: visible; transform: none; }
-    .nav-links { display: flex; gap: 22px; }
+    .nav-links { display: flex; align-items: center; gap: 22px; }
     .nav-links a { font-size: .93rem; color: var(--body); text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; }
     .nav-links a:hover { color: var(--ink); border-bottom-color: var(--orange); }
+    .nav-links .nav-more { position: relative; }
+    .nav-links .nav-more > summary { font-size: .93rem; color: var(--body); padding: 6px 0; border-bottom: 2px solid transparent; }
+    .nav-links .nav-more > summary:hover { color: var(--ink); border-bottom-color: var(--orange); }
+    .nav-links .nav-more[open] > summary { color: var(--ink); }
+    .nav-links .nav-more .cv-options { min-width: 180px; }
+    .nav-links .nav-more .cv-options a { font-size: .93rem; padding: 10px 12px; border-bottom: 0; }
     .lang { display: flex; align-items: center; border: 1px solid var(--rule); border-radius: 999px; padding: 3px; }
     .lang button { font: inherit; font-size: .8rem; font-weight: 700; color: var(--muted); background: none; border: 0; border-radius: 999px; padding: 6px 11px; cursor: pointer; min-height: 32px; }
     .lang button.active { background: var(--brand); color: var(--on-brand); }
@@ -423,13 +429,18 @@
     <a class="nav-name" href="#home">Rodrigo Matos Silva</a>
     <nav class="nav-links" aria-label="Principal">
       <a href="#impact" data-i18n="nav_impact">Impacto</a>
-      <a href="#experience" data-i18n="nav_exp">Trajetória</a>
       <a href="#about" data-i18n="nav_about">Sobre</a>
-      <a href="#leadership" data-i18n="nav_leadership">Liderança</a>
       <a href="#ai" data-i18n="nav_ai">IA</a>
       <a href="#product" data-i18n="nav_project">Projetos</a>
-      <a href="#skills" data-i18n="nav_skills">Skills</a>
-      <a href="#certifications" data-i18n="nav_cert">Certificações</a>
+      <details class="cv-menu nav-more">
+        <summary data-i18n="nav_more">Mais</summary>
+        <div class="cv-options">
+          <a href="#experience" data-i18n="nav_exp">Trajetória</a>
+          <a href="#leadership" data-i18n="nav_leadership">Liderança</a>
+          <a href="#skills" data-i18n="nav_skills">Skills</a>
+          <a href="#certifications" data-i18n="nav_cert">Certificações</a>
+        </div>
+      </details>
       <a href="#contact" data-i18n="nav_contact">Contato</a>
     </nav>
     <div class="lang" role="group" aria-label="Idioma / Language">
@@ -1013,6 +1024,7 @@ const i18n = {
 "nav_skills": "Skills",
 "nav_cert": "Certificações",
 "nav_contact": "Contato",
+"nav_more": "Mais",
 "hero_eyebrow": "Executivo de Engenharia",
 "hero_domains": "Comercial &thinsp;·&thinsp; Marketplace &thinsp;·&thinsp; Pagamentos &thinsp;·&thinsp; Crédito &thinsp;·&thinsp; Dados",
 "hero_desc": "Grandes empresas não podem parar para se modernizar. Lidero a engenharia que moderniza sistemas críticos <strong>enquanto milhões de transações continuam rodando</strong>.<br><br>Hoje no <strong>Grupo Casas Bahia</strong>: 5 tribos, 25 squads e 170+ pessoas em Comercial (catálogo, preço e frete), Marketplace, Pagamentos, Crédito, Antifraude, Seguros e Dados de Cliente.",
@@ -1235,6 +1247,7 @@ const i18n = {
 "nav_skills": "Skills",
 "nav_cert": "Certifications",
 "nav_contact": "Contact",
+"nav_more": "More",
 "hero_eyebrow": "Engineering Executive",
 "hero_domains": "Commerce &thinsp;·&thinsp; Marketplace &thinsp;·&thinsp; Payments &thinsp;·&thinsp; Credit &thinsp;·&thinsp; Data",
 "hero_desc": "Large companies can’t stop to modernize. I lead the engineering that modernizes critical systems <strong>while millions of transactions keep running</strong>.<br><br>Currently at <strong>Grupo Casas Bahia</strong>: 5 tribes, 25 squads and 170+ people across Commerce (catalog, pricing and freight), Marketplace, Payments, Credit, Anti-Fraud, Insurance and Customer Data.",
