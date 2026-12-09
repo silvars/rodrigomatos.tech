@@ -108,7 +108,7 @@
   function t() { return T[lang()]; }
   function domainShort(d) { return DOMAIN_SHORT[lang()][d]; }
 
-  const OFFICIAL = 'https://cloud.google.com/learn/certification/generative-ai-leader';
+  const OFFICIAL = 'https://forms.gle/soztS7Q74AXBncATA';
   const LETTERS = ['A', 'B', 'C', 'D'];
   const app = document.getElementById('app');
 
